@@ -602,16 +602,6 @@ New: 8000 samples / 128 = 62 iterations per epoch
 
 **Result:** ~50% faster training with same accuracy ✓
 
-### Expected Training Time
-
-**GPU (CUDA):**
-- Total: ~2-3 minutes
-- Per epoch: ~8-10 seconds
-
-**CPU:**
-- Total: ~8-10 minutes  
-- Per epoch: ~25-30 seconds
-
 ---
 
 ## Performance Optimization
@@ -696,35 +686,3 @@ The bright pixel creates a unique activation pattern in the convolutional layers
 
 ---
 
-## Submission
-
-### Git Repository
-
-```bash
-git init
-git add pixel_coordinate_prediction.ipynb requirements.txt .gitignore README.md
-git commit -m "ML Assignment - Supervised Regression"
-git remote add origin <your-repo-url>
-git push -u origin main
-```
-
-### Compressed File
-
-```bash
-zip ml_assignment.zip pixel_coordinate_prediction.ipynb requirements.txt .gitignore README.md
-```
-
----
-
-## Contact & Questions
-
-For questions or clarifications about this implementation, refer to:
-- Code comments in the notebook
-- This README documentation
-- PyTorch official documentation
-
----
-
-**Last Updated:** February 2026  
-**Assignment:** ML Supervised Regression - Pixel Coordinate Prediction  
-**Status:** Complete and ready for submission
